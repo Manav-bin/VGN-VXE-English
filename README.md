@@ -15,15 +15,15 @@ This project contains two independent Windows options for the VGN VXE75 V2. Use 
 
 ## Downloads and first use
 
-**[Open the software release](https://github.com/Manav-bin/VGN-VXE-English/releases/tag/v4.0.10-english.1)**. Choose an explicitly named asset below. GitHub’s automatic source archives contain the repository files.
+**[Open the software release](https://github.com/Manav-bin/VGN-VXE-English/releases/tag/v4.0.10-english.1)**. The download links below point to verified files in this repository. Git LFS stores the full installer as one executable.
 
 | Asset | Contents |
 |---|---|
-| `VXE75-V2-Offline-English.zip` | Standalone local HTML, ready to extract and open |
-| `VXE75-V2-Offline-English-Setup.exe` | The same page and a Start menu shortcut |
-| `VGN-VHUB-4.0.10-English-x64.exe` | Single-file full desktop installer with **Remap Settings** |
-| `VGN-analysis-and-source.zip` | Original analysis snapshot, recovered JavaScript, patches, checksums and QA evidence |
-| `SHA256SUMS.txt` | SHA-256 digests for the software downloads |
+| [`VXE75-V2-Offline-English.zip`](https://github.com/Manav-bin/VGN-VXE-English/raw/38e41dc84acf913d5cf8d4bbebed658d085be2c4/downloads/VXE75-V2-Offline-English.zip) | Standalone local HTML, ready to extract and open |
+| [`VXE75-V2-Offline-English-Setup.exe`](https://github.com/Manav-bin/VGN-VXE-English/raw/38e41dc84acf913d5cf8d4bbebed658d085be2c4/downloads/VXE75-V2-Offline-English-Setup.exe) | The same page and a Start menu shortcut |
+| [`VGN-VHUB-4.0.10-English-x64.exe`](https://media.githubusercontent.com/media/Manav-bin/VGN-VXE-English/38e41dc84acf913d5cf8d4bbebed658d085be2c4/downloads/VGN-VHUB-4.0.10-English-x64.exe) | Single-file full desktop installer with **Remap Settings** |
+| [`VGN-analysis-and-source.zip`](https://github.com/Manav-bin/VGN-VXE-English/raw/38e41dc84acf913d5cf8d4bbebed658d085be2c4/downloads/VGN-analysis-and-source.zip) | Original analysis snapshot, recovered JavaScript, patches, checksums and QA evidence |
+| [`SHA256SUMS.txt`](https://github.com/Manav-bin/VGN-VXE-English/raw/38e41dc84acf913d5cf8d4bbebed658d085be2c4/downloads/SHA256SUMS.txt) | SHA-256 digests for the software downloads |
 
 For offline settings, connect the keyboard by USB cable in wired mode or wake it on its 2.4 GHz receiver. Open the extracted HTML in desktop Edge or Chrome. Select **Connect keyboard**, make a change and choose **Apply changes**. It reads the device again to verify the edited values. A fresh read is available with **Read again**.
 
