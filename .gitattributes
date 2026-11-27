@@ -1,0 +1,5 @@
+recovered/** -text
+analysis/desktop.patch -text
+offline/VXE75-V2-Offline-English.html -text
+*.webp binary
+*.png binary

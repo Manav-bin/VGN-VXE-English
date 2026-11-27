@@ -1,0 +1,19 @@
+digraph Build {
+  graph [rankdir=TB, bgcolor="white", pad="0.18", nodesep=0.28, ranksep=0.42];
+  node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,color="#628380",fillcolor="#f2f7f5",fontcolor="#172b30",margin="0.15,0.1"];
+  edge [color="#4e6d70",arrowsize=.74,fontname="DejaVu Sans",fontsize=9];
+  vendor [label="Signed V-HUB 4.0.10 installer\nExact input SHA-256"];
+  unpack [label="Unpack NSIS → app-64.7z\nSeparate app.asar and loose files"];
+  renderer [label="Recover renderer + preload\n19 shipped renderer bundles"];
+  native [label="Retain vendor bytecode\nand hardware libraries"];
+  runtime [label="Pin Electron 37.10.3 x64\nVerify release ZIP SHA-256"];
+  patch [label="Set English defaults\nRemove observed ad and app-update paths"];
+  full [label="Rebuild app.asar + check entries\nPackage full Windows app with NSIS",fillcolor="#d6e5f3",color="#587594"];
+  proto [label="Trace VXE75 V2 settings\nHID report 4 • two pages"];
+  mini [label="Build independent English HTML\nEmbed artwork, UI and WebHID logic",fillcolor="#d9eee6"];
+  pack [label="Release HTML and small NSIS setup\nInstaller copies the same page"];
+  vendor -> unpack; unpack -> renderer; unpack -> native;
+  renderer -> patch; patch -> full; native -> full; runtime -> full;
+  renderer -> proto; proto -> mini; mini -> pack;
+  {rank=same; native; renderer; runtime}
+}

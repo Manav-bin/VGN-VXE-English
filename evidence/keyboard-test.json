@@ -1,0 +1,38 @@
+{
+  "native": {
+    "secure": true,
+    "webHID": true
+  },
+  "results": [
+    {
+      "scenario": "cable",
+      "passed": true,
+      "externalRequests": 0
+    },
+    {
+      "scenario": "receiver",
+      "passed": true,
+      "externalRequests": 0
+    },
+    {
+      "scenario": "different-model",
+      "passed": true,
+      "externalRequests": 0
+    },
+    {
+      "scenario": "missing-interface",
+      "passed": true,
+      "externalRequests": 0
+    },
+    {
+      "scenario": "write-failure",
+      "passed": true,
+      "externalRequests": 0
+    },
+    {
+      "scenario": "unknown-value",
+      "passed": true,
+      "externalRequests": 0
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+PE checksum   : 08C6FCB7
+
+Signature Index: 0  (Primary Signature)
+
+Message digest algorithm  : SHA256
+Current message digest    : DE12F0A18B2DE468519A84B238B2D660381B02A7E2D8F3426102D24EEEE8DC34 
+Calculated message digest : DE12F0A18B2DE468519A84B238B2D660381B02A7E2D8F3426102D24EEEE8DC34 
+
+Signer's certificate:
+	------------------
+	Signer #0:
+		Subject: /C=CN/ST=Fujian/L=Fuzhou/O=Fuzhou Geek Yanxuan Technology Co., Ltd./CN=Fuzhou Geek Yanxuan Technology Co., Ltd.
+		Issuer : /C=PL/O=Asseco Data Systems S.A./CN=Certum Code Signing 2021 CA
+		Serial : 6847073651F907146BFF6D832DD41C0F
+		Certificate expiration date:
+			notBefore : Jan 14 09:48:02 2026 GMT
+			notAfter : Jan 14 09:48:01 2027 GMT
+
+Message digest algorithm: SHA256
+
+Authenticated attributes:
+	Microsoft Individual Code Signing purpose
+	Text description: VGN VHUB
+	Message digest: B205B73B2B15BEB021570E3C51A6318F85549FC1E5623DCCDC674EB996E07D6F 
+
+Countersignatures:
+	Timestamp time: Nov  3 06:13:07 2026 GMT
+	Signing time: Nov  3 06:13:07 2026 GMT
+	Hash Algorithm: sha256
+	Issuer: /C=US/O=DigiCert, Inc./CN=DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1
+	Serial: 084FDC334F7E454EDBC30F8FF9921835
+
+CAfile: /etc/ssl/certs/ca-certificates.crt
+CRLfile: work/vendor-chain.crl.pem
+TSA's certificates file: /etc/ssl/certs/ca-certificates.crt
+TSA's CRL file: work/time-chain.crl.pem
+
+Timestamp verified using:
+	------------------
+	Signer #2:
+		Subject: /C=US/O=DigiCert Inc/OU=www.digicert.com/CN=DigiCert Trusted Root G4
+		Issuer : /C=US/O=DigiCert Inc/OU=www.digicert.com/CN=DigiCert Trusted Root G4
+		Serial : 059B1B579E8E2132E23907BDA777755C
+		Certificate expiration date:
+			notBefore : Aug  1 12:00:00 2013 GMT
+			notAfter : Jan 15 12:00:00 2038 GMT
+
+	------------------
+	Signer #1:
+		Subject: /C=US/O=DigiCert, Inc./CN=DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1
+		Issuer : /C=US/O=DigiCert Inc/OU=www.digicert.com/CN=DigiCert Trusted Root G4
+		Serial : 0DC7AC5705FF21992E4043220C3A4986
+		Certificate expiration date:
+			notBefore : May  7 00:00:00 2025 GMT
+			notAfter : Jan 14 23:59:59 2038 GMT
+
+	------------------
+	Signer #0:
+		Subject: /C=US/O=DigiCert, Inc./CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1
+		Issuer : /C=US/O=DigiCert, Inc./CN=DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1
+		Serial : 084FDC334F7E454EDBC30F8FF9921835
+		Certificate expiration date:
+			notBefore : Aug  5 00:00:00 2026 GMT
+			notAfter : Nov  4 23:59:59 2037 GMT
+
+Ignored TSA's CRL distribution point: http://crl3.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crl
+
+Certificate Revocation List verified using:
+	------------------
+	Signer #2:
+		Subject: /C=US/O=DigiCert Inc/OU=www.digicert.com/CN=DigiCert Trusted Root G4
+		Issuer : /C=US/O=DigiCert Inc/OU=www.digicert.com/CN=DigiCert Trusted Root G4
+		Serial : 059B1B579E8E2132E23907BDA777755C
+		Certificate expiration date:
+			notBefore : Aug  1 12:00:00 2013 GMT
+			notAfter : Jan 15 12:00:00 2038 GMT
+
+	------------------
+	Signer #1:
+		Subject: /C=US/O=DigiCert, Inc./CN=DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1
+		Issuer : /C=US/O=DigiCert Inc/OU=www.digicert.com/CN=DigiCert Trusted Root G4
+		Serial : 0DC7AC5705FF21992E4043220C3A4986
+		Certificate expiration date:
+			notBefore : May  7 00:00:00 2025 GMT
+			notAfter : Jan 14 23:59:59 2038 GMT
+
+	------------------
+	Signer #0:
+		Subject: /C=US/O=DigiCert, Inc./CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1
+		Issuer : /C=US/O=DigiCert, Inc./CN=DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1
+		Serial : 084FDC334F7E454EDBC30F8FF9921835
+		Certificate expiration date:
+			notBefore : Aug  5 00:00:00 2026 GMT
+			notAfter : Nov  4 23:59:59 2037 GMT
+
+Timestamp Server Signature CRL verification: ok
+Timestamp serial number: D8C35D87642AD6A5063B26D6293B95B5
+
+Timestamp Server Signature verification: ok
+Signature verification time: Nov  3 06:13:07 2026 GMT
+Signing certificate chain verified using:
+	------------------
+	Signer #2:
+		Subject: /C=PL/O=Unizeto Technologies S.A./OU=Certum Certification Authority/CN=Certum Trusted Network CA 2
+		Issuer : /C=PL/O=Unizeto Technologies S.A./OU=Certum Certification Authority/CN=Certum Trusted Network CA 2
+		Serial : 21D6D04A4F250FC93237FCAA5E128DE9
+		Certificate expiration date:
+			notBefore : Oct  6 08:39:56 2011 GMT
+			notAfter : Oct  6 08:39:56 2046 GMT
+
+	------------------
+	Signer #1:
+		Subject: /C=PL/O=Asseco Data Systems S.A./CN=Certum Code Signing 2021 CA
+		Issuer : /C=PL/O=Unizeto Technologies S.A./OU=Certum Certification Authority/CN=Certum Trusted Network CA 2
+		Serial : 99A3800A26553B65ABDC6E84A6B3EA39
+		Certificate expiration date:
+			notBefore : May 19 05:32:18 2021 GMT
+			notAfter : May 18 05:32:18 2036 GMT
+
+	------------------
+	Signer #0:
+		Subject: /C=CN/ST=Fujian/L=Fuzhou/O=Fuzhou Geek Yanxuan Technology Co., Ltd./CN=Fuzhou Geek Yanxuan Technology Co., Ltd.
+		Issuer : /C=PL/O=Asseco Data Systems S.A./CN=Certum Code Signing 2021 CA
+		Serial : 6847073651F907146BFF6D832DD41C0F
+		Certificate expiration date:
+			notBefore : Jan 14 09:48:02 2026 GMT
+			notAfter : Jan 14 09:48:01 2027 GMT
+
+Ignored CRL distribution point: http://ccsca2021.crl.certum.pl/ccsca2021.crl
+
+Certificate Revocation List verified using:
+	------------------
+	Signer #2:
+		Subject: /C=PL/O=Unizeto Technologies S.A./OU=Certum Certification Authority/CN=Certum Trusted Network CA 2
+		Issuer : /C=PL/O=Unizeto Technologies S.A./OU=Certum Certification Authority/CN=Certum Trusted Network CA 2
+		Serial : 21D6D04A4F250FC93237FCAA5E128DE9
+		Certificate expiration date:
+			notBefore : Oct  6 08:39:56 2011 GMT
+			notAfter : Oct  6 08:39:56 2046 GMT
+
+	------------------
+	Signer #1:
+		Subject: /C=PL/O=Asseco Data Systems S.A./CN=Certum Code Signing 2021 CA
+		Issuer : /C=PL/O=Unizeto Technologies S.A./OU=Certum Certification Authority/CN=Certum Trusted Network CA 2
+		Serial : 99A3800A26553B65ABDC6E84A6B3EA39
+		Certificate expiration date:
+			notBefore : May 19 05:32:18 2021 GMT
+			notAfter : May 18 05:32:18 2036 GMT
+
+	------------------
+	Signer #0:
+		Subject: /C=CN/ST=Fujian/L=Fuzhou/O=Fuzhou Geek Yanxuan Technology Co., Ltd./CN=Fuzhou Geek Yanxuan Technology Co., Ltd.
+		Issuer : /C=PL/O=Asseco Data Systems S.A./CN=Certum Code Signing 2021 CA
+		Serial : 6847073651F907146BFF6D832DD41C0F
+		Certificate expiration date:
+			notBefore : Jan 14 09:48:02 2026 GMT
+			notAfter : Jan 14 09:48:01 2027 GMT
+
+Signature CRL verification: ok
+Signature verification: ok
+
+Number of verified signatures: 1
+Succeeded

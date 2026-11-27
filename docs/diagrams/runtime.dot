@@ -1,0 +1,27 @@
+digraph Runtime {
+ graph [rankdir=TB,bgcolor="white",pad=.2,nodesep=.25,ranksep=.43];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,color="#628380",fillcolor="#f2f7f5",fontcolor="#172b30",margin="0.13,0.1"];
+ edge [color="#4e6d70",arrowsize=.7,fontname="DejaVu Sans",fontsize=9];
+ subgraph cluster_full {
+   label="Full English V-HUB • Electron on Windows";color="#8aa5b9";fontname="DejaVu Sans";
+   ui [label="Renderer\nProfiles, remapping, macros, settings"];
+   pre [label="Preload bridge\nIPC messages and device events"];
+   main [label="Local bootstrap → main V8 bytecode\nSeparate English profile"];
+   hardware [label="Vendor hardware modules\nHID / USB and lighting"];
+   updater [label="Local app-update status\nNo update download",fillcolor="#ebf0f5"];
+   ui -> pre; pre -> main [dir=both]; main -> hardware [dir=both]; main -> updater;
+ }
+ subgraph cluster_off {
+   label="Offline HTML • desktop Edge or Chrome";color="#88ada1";fontname="DejaVu Sans";
+   page [label="Embedded English UI and assets"];
+   checks [label="Device chooser + model validation\nVID, PID, name, input/output report"];
+   hid [label="WebHID settings interface\nRead, write, read back"];
+   page -> checks; checks -> hid [dir=both];
+ }
+ device [label="VGN VXE75 V2\nCable or 2.4 GHz receiver",fillcolor="#d9eee6"];
+ cloud [label="Vendor services\nAccount, cloud presets, firmware",fillcolor="#f4ebdc",color="#aa8659"];
+ ui -> cloud [label="optional API paths",style=dashed];
+ ui -> device [label="WebHID on supported paths",dir=both];
+ hardware -> device [dir=both];
+ hid -> device [dir=both];
+}

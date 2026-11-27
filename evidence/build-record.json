@@ -1,0 +1,13 @@
+{
+  "changedAsarEntries": [
+    "node_modules/electron-updater/out/main.js",
+    "dist/main/index.js",
+    "dist/renderer/assets/index-seCjVZ2a.js",
+    "dist/renderer/assets/trayMenu-BV6f_b38.js",
+    "dist/renderer/index.html",
+    "package.json"
+  ],
+  "removedUpdaterEntries": 31,
+  "asarSha256": "cd2743901fae622c00abc98ab6f54ff1e3c4e2adc7933cabab38cbdb6ad4e00a",
+  "asarHeaderSha256": "b44d43c1af35cd105b58de000ba91bb08a64f73194f8b29fc88fb17b10c6df59"
+}

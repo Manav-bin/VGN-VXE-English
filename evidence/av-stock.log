@@ -1,0 +1,13 @@
+work/upstream/runtime/electron.exe: Win.Packed.Mikey-9859688-0 FOUND
+
+----------- SCAN SUMMARY -----------
+Known viruses: 3628228
+Engine version: 1.4.6
+Scanned directories: 0
+Scanned files: 1
+Infected files: 1
+Data scanned: 207.72 MB
+Data read: 195.05 MB (ratio 1.06:1)
+Time: 62.351 sec (1 m 2 s)
+Start Date: 2026:11:27 09:30:28
+End Date:   2026:11:27 09:31:30

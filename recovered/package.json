@@ -1,0 +1,29 @@
+{
+  "name": "VGN-VHUB",
+  "productName": "VGN VHUB",
+  "version": "4.0.10",
+  "description": "VGN VHUB",
+  "main": "./dist/main/index.js",
+  "author": "VGN <tech@vgnclub.com>",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "@electron-toolkit/preload": "^3.0.2",
+    "@electron-toolkit/utils": "^4.0.0",
+    "@vgnlab/vgn-lighting-engine": "^1.0.9",
+    "@vgnlab/vgn-serve": "^1.0.26",
+    "adm-zip": "^0.5.17",
+    "axios": "^1.16.1",
+    "electron-store": "^11.0.2",
+    "electron-updater": "^6.8.3",
+    "idb": "^8.0.3",
+    "lodash": "^4.18.1",
+    "node-hid": "^3.3.0",
+    "omggif": "^1.0.10",
+    "uiohook-napi": "^1.5.5",
+    "usb": "^2.17.0"
+  },
+  "overrides": {
+    "unicorn-magic": "0.1.0"
+  }
+}

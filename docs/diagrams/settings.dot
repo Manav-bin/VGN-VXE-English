@@ -1,0 +1,16 @@
+digraph Settings {
+ graph [rankdir=TB,bgcolor="white",pad=.18,nodesep=.33,ranksep=.37];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,color="#648381",fillcolor="#f2f7f5",fontcolor="#172b30",margin="0.13,0.08"];
+ edge [color="#4e6d70",arrowsize=.7,fontname="DejaVu Sans",fontsize=9];
+ choose [label="Connect keyboard\nBrowser supplies granted HID interfaces"];
+ validate [label="Check model name and USB IDs\nRequire input + output report 4"];
+ read [label="Read offsets 0 and 24\nTwo replies build a 48-byte baseline"];
+ edit [label="User edits fields and selects Apply changes"];
+ merge [label="Read both pages again\nOverlay only the edited bytes"];
+ write [label="Write offsets 0 and 24\nSend command 6 for each page"];
+ verify [label="Read both pages again\nCompare edited offsets and show returned values",fillcolor="#d9eee6"];
+ reject [label="Wrong model or interface\nReject before reading or writing",fillcolor="#f4ebdc",color="#aa8659"];
+ retry [label="Write interrupted\nClear baseline; require a new read",fillcolor="#f4ebdc",color="#aa8659"];
+ choose -> validate; validate -> read [label="matches"]; validate -> reject [label="mismatch"]; read -> edit -> merge -> write -> verify;
+ write -> retry [label="error"]; retry -> read [label="Read again",style=dashed,constraint=false];
+}

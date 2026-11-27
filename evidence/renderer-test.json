@@ -1,0 +1,17 @@
+{
+  "simulatedOSLocale": "zh-CN",
+  "home": "Welcome to VGN HUB\n\nConnect your device. If it is wireless, press a key or mouse button to wake it.",
+  "settings": "Back\nSystem Settings\n\nClose to tray\n\nLaunch at startup\n\nFirmware Tools\n\nMouse Firmware Tool\nMouse Pairing\nKeyboard Firmware Tool\n\nAbout VGN HUB\n\nFeedback\nVGN Official Website\nCurrent version V4.0.10\n\nCopyright ©2026 VGN. All rights reserved.",
+  "tray": [
+    "Settings",
+    "Exit"
+  ],
+  "external": [],
+  "errors": [],
+  "nativeCalls": [
+    "getDevice",
+    "stopAllMusicRhythm",
+    "zhouDestroySdk",
+    "getAutoLaunch"
+  ]
+}
