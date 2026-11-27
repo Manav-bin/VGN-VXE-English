@@ -3,3 +3,4 @@ analysis/desktop.patch -text
 offline/VXE75-V2-Offline-English.html -text
 *.webp binary
 *.png binary
+downloads/VGN-VHUB-4.0.10-English-x64.exe filter=lfs diff=lfs merge=lfs -text
